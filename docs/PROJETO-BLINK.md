@@ -33,7 +33,7 @@ Automotivo.
 (a higienização pode voltar quando houver profissional; o Instagram ainda tem
 um vídeo antigo sobre ela). Não colocar no site.
 
-**Black Friday 2026 (ativa):** 15% de desconto em serviços particulares.
+**Black Friday 2026 (encerrada em 30/11; desligada no código em 01/12):** 15% de desconto em serviços particulares.
 Banner-arte na abertura da página inicial (`components/HeroBlackFriday.jsx`):
 arte flat (sem neon) com foto real, em `public/black-friday/bf-computador-v2.jpg`
 e `bf-celular-v2.jpg`, gerada por `docs/banner-black-friday.py`, com o botão do
